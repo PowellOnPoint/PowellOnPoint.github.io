@@ -2,6 +2,9 @@
 title: "Projects & Research"
 aliases:
   - research.html
+format:
+  html:
+    body-classes: contents
 listing:
   contents:
     - projects/*.{qmd,ipynb}
@@ -9,10 +12,9 @@ listing:
   type: default
   sort: "date desc"
   categories: true
-  sort-ui: true
-  filter-ui: true
-  image-align: left
-  fields: [image, date, title, author, description, categories]
+  sort-ui: false
+  filter-ui: false
+  fields: [date, title, description, categories]
 ---
 
 Course projects, analyses, and research notes.

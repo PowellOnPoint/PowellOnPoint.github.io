@@ -4,16 +4,19 @@ subtitle: "CPT MI KSARNG"
 image: images/DOD.jpg
 about:
   template: trestles
+format:
+  html:
+    body-classes: army
 ---
 
-<div style="display: flex; gap: 10px; margin: 10px 0;">
-<img src="images/icons/flagpack--gb-nir.svg" alt="Northern Ireland" style="height:22px; vertical-align: middle; border: none; outline: none;">
-<img src="images/icons/flagpack--ca.svg" alt="Canada" style="height:22px; vertical-align: middle; border: none; outline: none;">
-<img src="images/icons/flagpack--au.svg" alt="Australia" style="height:22px; vertical-align: middle; border: none; outline: none;">
-<img src="images/icons/flagpack--ie.svg" alt="Ireland" style="height:22px; vertical-align: middle; border: none; outline: none;">
-<img src="images/icons/flagpack--jo.svg" alt="Jordan" style="height:22px; vertical-align: middle; border: none; outline: none;">
-<img src="images/icons/flagpack--kw.svg" alt="Kuwait" style="height:22px; vertical-align: middle; border: none; outline: none;">
-<img src="images/icons/flagpack--qa.svg" alt="Qatar" style="height:22px; vertical-align: middle; border: none; outline: none;">
+<div class="flag-row">
+<img src="images/icons/flagpack--gb-nir.svg" alt="Northern Ireland">
+<img src="images/icons/flagpack--ca.svg" alt="Canada">
+<img src="images/icons/flagpack--au.svg" alt="Australia">
+<img src="images/icons/flagpack--ie.svg" alt="Ireland">
+<img src="images/icons/flagpack--jo.svg" alt="Jordan">
+<img src="images/icons/flagpack--kw.svg" alt="Kuwait">
+<img src="images/icons/flagpack--qa.svg" alt="Qatar">
 </div>
 
 Captain Aaron M Powell is a commissioned Military Intelligence Officer in the Kansas Army National Guard. CPT Powell currently drills with the 35th Infantry Division Headquarters in Leavenworth, Kansas.

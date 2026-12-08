@@ -7,15 +7,16 @@ format:
 image: images/prof_pic.jpg
 about:
   template: trestles
-  links:
-    - icon: github
-      text: GitHub
-      href: https://github.com/powellonpoint
-    - text: '<img src="images/icons/x-custom.svg" style="height:14px; vertical-align: middle;"> (Formerly Twitter)'
-      href: https://x.com/powellonpoint
-    - icon: linkedin
-      text: LinkedIn
-      href: https://www.linkedin.com/in/aaronmpowell2/
 ---
 
+::: {.home-lede}
 A price, a tip, a phone call, a fill. Each one is a decision that already happened, and each one leaves a record that can be checked. This site is about those two moments: what you can know before you act, and what has to stay true after you do.
+:::
+
+::: {.home-works}
+[From Configuration Files to a Warehouse](research/point-warehouse.qmd)
+
+[Whom to Call for a Deposit](research/whom-to-call.qmd)
+
+[Predicting NYC Yellow Taxi Tips](projects/taxi-tips.qmd)
+:::

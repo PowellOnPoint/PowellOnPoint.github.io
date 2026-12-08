@@ -1,5 +1,8 @@
 ---
 title: "Books"
+format:
+  html:
+    body-classes: books
 ---
 
 Not all inclusive, but the ones you may want to read.

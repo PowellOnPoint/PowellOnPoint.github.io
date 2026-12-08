@@ -4,11 +4,19 @@ project:
 
 website:
   title: "Aaron Powell"
-  description: "Data Science Portfolio & Projects"
+  description: "Models, markets, and the record of a decision"
   site-url: https://powellonpoint.github.io
   repo-url: https://github.com/powellonpoint/powellonpoint.github.io
+  open-graph: true
+  twitter-card:
+    creator: "@powellonpoint"
+    card-style: summary
+  page-footer:
+    border: true
+    left: "Aaron Powell"
+    right: "2026"
   navbar:
-    background: dark
+    background: light
     left:
       - href: index.qmd
         text: Home
@@ -17,24 +25,30 @@ website:
       - href: books.qmd
         text: Books
     right:
-      - text: '<img src="/images/icons/github.svg" alt="GitHub" style="height:24px; vertical-align: middle;">'
+      - text: '<img src="/images/icons/github.svg" alt="GitHub" style="height:18px; vertical-align: middle;">'
         href: https://github.com/powellonpoint
-      - text: '<img src="/images/icons/linkedin.svg" alt="LinkedIn" style="height:24px; vertical-align: middle;">'
+      - text: '<img src="/images/icons/linkedin.svg" alt="LinkedIn" style="height:18px; vertical-align: middle;">'
         href: https://www.linkedin.com/in/aaronmpowell2/
-      - text: '<img src="/images/icons/x-custom.svg" alt="X" style="height:24px; vertical-align: middle;">'
+      - text: '<img src="/images/icons/x-custom.svg" alt="X" style="height:18px; vertical-align: middle;">'
         href: https://x.com/powellonpoint
-      - text: '<img src="/images/icons/cif--us.svg" alt="Army" style="height:22px; vertical-align: middle;">'
+      - text: '<img src="/images/icons/cif--us.svg" alt="Army" style="height:16px; vertical-align: middle;">'
         href: army.qmd
 
 format:
   html:
-    theme: spacelab
+    theme:
+      - default
+      - theme.scss
     css: styles.css
+    include-in-header: fonts.html
+    favicon: images/favicon.svg
+    highlight-style: github
     toc: true
     grid:
-      sidebar-width: 250px
-      body-width: 2000px
-      margin-width: 150px
+      sidebar-width: 240px
+      body-width: 680px
+      margin-width: 240px
+      gutter-width: 24px
     code-copy: true
     code-overflow: wrap
 
