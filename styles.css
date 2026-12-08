@@ -1,0 +1,73 @@
+/* The article column grows with the viewport. A phone gets one padded column.
+   A wide monitor uses the screen instead of a centered 2000px strip. */
+
+@media (max-width: 991.98px) {
+  body .page-columns {
+    grid-template-columns:
+      [screen-start] 0
+      [screen-start-inset page-start page-start-inset body-start-outset] 0
+      [body-start] 1rem
+      [body-content-start] minmax(0, 1fr)
+      [body-content-end] 1rem
+      [body-end] 0
+      [body-end-outset] 0
+      [page-end-inset] 0
+      [page-end] 0
+      [screen-end-inset] 0
+      [screen-end] !important;
+  }
+}
+
+@media (min-width: 992px) {
+  body .page-columns {
+    grid-template-columns:
+      [screen-start] clamp(1rem, 2vw, 2.5rem)
+      [screen-start-inset] 0
+      [page-start page-start-inset] 0
+      [body-start-outset] 0
+      [body-start] 0
+      [body-content-start] minmax(0, 1fr)
+      [body-content-end] clamp(1.25rem, 2vw, 2.5rem)
+      [body-end] 0
+      [body-end-outset] minmax(0px, 16rem)
+      [page-end-inset] 0
+      [page-end] 0
+      [screen-end-inset] clamp(1rem, 2vw, 2.5rem)
+      [screen-end] !important;
+  }
+
+  /* Home and Army have no margin column, so the portrait and text use the screen. */
+  #quarto-content.page-columns > .quarto-about-trestles {
+    grid-column: screen-start / screen-end;
+    padding-inline: clamp(1.25rem, 3vw, 3.5rem);
+    box-sizing: border-box;
+  }
+
+  .quarto-about-trestles .about-entity {
+    flex: 0 1 22rem;
+    width: min(22rem, 34%);
+    max-width: 22rem;
+  }
+
+  .quarto-about-trestles .about-contents {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+
+  /* The homepage lede is short, so keep the portrait and text together in the middle. */
+  body.home #quarto-content.page-columns > .quarto-about-trestles {
+    max-width: 76rem;
+    margin-inline: auto;
+    align-items: center;
+  }
+
+  body.home .quarto-about-trestles .about-contents {
+    max-width: 38rem;
+  }
+}
+
+.quarto-about-trestles .about-image {
+  width: min(20em, 100%) !important;
+  max-width: 100%;
+  height: auto;
+}
