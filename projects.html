@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Projects – Aaron Powell</title>
+<title>Projects &amp; Research – Aaron Powell</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -82,9 +82,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-image','listing-title','listing-subtitle','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-image','listing-date','listing-title','listing-author','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
       
-      searchColumns: ["listing-title","listing-author","listing-date","listing-image","listing-description","listing-categories"],
+      searchColumns: ["listing-date","listing-title","listing-author","listing-subtitle","listing-image","listing-description","listing-categories"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -157,15 +157,11 @@ window.Quarto = {
   </li>  
   <li class="nav-item">
     <a class="nav-link active" href="./projects.html" aria-current="page"> 
-<span class="menu-text">Projects</span></a>
+<span class="menu-text">Projects &amp; Research</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./books.html"> 
 <span class="menu-text">Books</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./research.html"> 
-<span class="menu-text">Research</span></a>
   </li>  
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
@@ -198,13 +194,13 @@ window.Quarto = {
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         
-    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(5)</span></div><div class="category" data-category="RURB">EDA <span class="quarto-category-count">(4)</span></div><div class="category" data-category="SW52ZXN0bWVudHM=">Investments <span class="quarto-category-count">(1)</span></div><div class="category" data-category="S2FnZ2xl">Kaggle <span class="quarto-category-count">(1)</span></div><div class="category" data-category="TW9kZWxpbmc=">Modeling <span class="quarto-category-count">(4)</span></div><div class="category" data-category="UHl0aG9u">Python <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Ug==">R <span class="quarto-category-count">(4)</span></div><div class="category" data-category="UkFH">RAG <span class="quarto-category-count">(1)</span></div><div class="category" data-category="UmVncmVzc2lvbg==">Regression <span class="quarto-category-count">(2)</span></div><div class="category" data-category="VGhlb3J5">Theory <span class="quarto-category-count">(1)</span></div><div class="category" data-category="VmlzdWFscw==">Visuals <span class="quarto-category-count">(1)</span></div></div></div>
+    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(8)</span></div><div class="category" data-category="QmFuayUyME1hcmtldGluZw==">Bank Marketing <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Q2xhc3NpZmljYXRpb24=">Classification <span class="quarto-category-count">(1)</span></div><div class="category" data-category="RGF0YWJhc2U=">Database <span class="quarto-category-count">(1)</span></div><div class="category" data-category="RURB">EDA <span class="quarto-category-count">(4)</span></div><div class="category" data-category="SW52ZXN0bWVudHM=">Investments <span class="quarto-category-count">(1)</span></div><div class="category" data-category="S2FnZ2xl">Kaggle <span class="quarto-category-count">(1)</span></div><div class="category" data-category="TG9naXN0aWM=">Logistic <span class="quarto-category-count">(1)</span></div><div class="category" data-category="TW9kZWxpbmc=">Modeling <span class="quarto-category-count">(4)</span></div><div class="category" data-category="TXlTUUw=">MySQL <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Tm90ZXM=">Notes <span class="quarto-category-count">(1)</span></div><div class="category" data-category="UE9JTlQ=">POINT <span class="quarto-category-count">(1)</span></div><div class="category" data-category="UHl0aG9u">Python <span class="quarto-category-count">(2)</span></div><div class="category" data-category="Ug==">R <span class="quarto-category-count">(5)</span></div><div class="category" data-category="UkFH">RAG <span class="quarto-category-count">(1)</span></div><div class="category" data-category="UmVncmVzc2lvbg==">Regression <span class="quarto-category-count">(2)</span></div><div class="category" data-category="VGhlb3J5">Theory <span class="quarto-category-count">(1)</span></div><div class="category" data-category="VHJhZGluZw==">Trading <span class="quarto-category-count">(1)</span></div><div class="category" data-category="VmlzdWFscw==">Visuals <span class="quarto-category-count">(1)</span></div></div></div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Projects</h1>
+<h1 class="title">Projects &amp; Research</h1>
 </div>
 
 
@@ -221,12 +217,12 @@ window.Quarto = {
 </header>
 
 
-<p>Browse interactive reports, analyses, and visualizations.</p>
+<p>Course projects, analyses, and research notes.</p>
 
 
 
 
-<div class="quarto-listing quarto-listing-container-grid" id="listing-listing">
+<div class="quarto-listing quarto-listing-container-default" id="listing-listing">
 <div class="listing-actions-group">
    <div class="input-group input-group-sm quarto-listing-sort">
     <span class="input-group-text"><i class="bi bi-sort-down"></i></span>
@@ -236,6 +232,15 @@ window.Quarto = {
       <option value="listing-title" data-direction="asc">
         Title
       </option>
+      <option value="listing-date-sort" data-direction="asc">
+        Date - Oldest
+      </option>
+      <option value="listing-date-sort" data-direction="desc">
+        Date - Newest
+      </option>
+      <option value="listing-author" data-direction="asc">
+        Author
+      </option>
     </select>
   </div>
     <div class="input-group input-group-sm quarto-listing-filter">
@@ -243,17 +248,89 @@ window.Quarto = {
       <input type="text" class="search form-control" placeholder="Filter">
     </div>
 </div>
-<div class="list grid quarto-listing-cols-3">
-<div class="g-col-1" data-index="0" data-categories="UHl0aG9uJTJDTW9kZWxpbmclMkNJbnZlc3RtZW50cw==" data-listing-date-sort="1777957200000" data-listing-file-modified-sort="1778005723607" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="119">
-<a href="./projects/naiveVWAP_backtest_report.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./images/naivevwap.png" class="thumbnail-image card-img" style="height: 150px;">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Naive VWAP model
-</h5>
+<div class="list quarto-listing-default">
+<div class="quarto-post image-left" data-index="0" data-categories="UiUyQ0xvZ2lzdGljJTJDQ2xhc3NpZmljYXRpb24lMkNCYW5rJTIwTWFya2V0aW5n" data-listing-date-sort="1796709600000" data-listing-file-modified-sort="1796757243919" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="7" data-listing-word-count-sort="1232">
+<div class="thumbnail"><a href="./research/whom-to-call.html" class="no-external">
+
+<img loading="lazy" src="./research/whom-to-call-slides/slide-01.png" class="thumbnail-image">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./research/whom-to-call.html" class="no-external">Whom to Call for a Deposit</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('Ug=='); return false;">R</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('TG9naXN0aWM='); return false;">Logistic</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('Q2xhc3NpZmljYXRpb24='); return false;">Classification</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('QmFuayUyME1hcmtldGluZw=='); return false;">Bank Marketing</div>
+
+</div>
+<div class="delink listing-description"><a href="./research/whom-to-call.html" class="no-external">
+<p>Who subscribes to a term deposit, from a pre-call logistic model and a completed-call PCA lasso.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./research/whom-to-call.html" class="no-external">
+<div class="listing-date">
+Dec 8, 2026
+</div>
+<div class="listing-author">
+Aaron Powell, Isabella Westlauer
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-left" data-index="1" data-categories="TXlTUUwlMkNEYXRhYmFzZSUyQ1RyYWRpbmclMkNQT0lOVA==" data-listing-date-sort="1795500000000" data-listing-file-modified-sort="1795542530505" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="373">
+<div class="thumbnail"><a href="./research/point-warehouse.html" class="no-external">
+
+<img loading="lazy" src="./research/slides/slide-01.png" class="thumbnail-image">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./research/point-warehouse.html" class="no-external">From Configuration Files to a Warehouse</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('TXlTUUw='); return false;">MySQL</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('RGF0YWJhc2U='); return false;">Database</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('VHJhZGluZw=='); return false;">Trading</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('UE9JTlQ='); return false;">POINT</div>
+
+</div>
+<div class="delink listing-description"><a href="./research/point-warehouse.html" class="no-external">
+<p>A database model for algorithmic trading systems: dated universes, price provenance, idempotent orders, and an implied-cash ledger.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./research/point-warehouse.html" class="no-external">
+<div class="listing-date">
+Nov 24, 2026
+</div>
+<div class="listing-author">
+Aaron Powell
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-left" data-index="2" data-categories="UHl0aG9uJTJDTW9kZWxpbmclMkNJbnZlc3RtZW50cw==" data-listing-date-sort="1777957200000" data-listing-file-modified-sort="1778005723607" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="119">
+<div class="thumbnail"><a href="./projects/naiveVWAP_backtest_report.html" class="no-external">
+
+<img loading="lazy" src="./images/naivevwap.png" class="thumbnail-image">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./projects/naiveVWAP_backtest_report.html" class="no-external">Naive VWAP model</a>
+</h3>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('UHl0aG9u'); return false;">Python</div>
@@ -263,22 +340,31 @@ Naive VWAP model
 <div class="listing-category" onclick="window.quartoListingCategory('SW52ZXN0bWVudHM='); return false;">Investments</div>
 
 </div>
-<div class="card-text listing-description delink">
+<div class="delink listing-description"><a href="./projects/naiveVWAP_backtest_report.html" class="no-external">
 <p>Backtest report of a VWAP model and trade allocation settings.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./projects/naiveVWAP_backtest_report.html" class="no-external">
+<div class="listing-date">
+May 5, 2026
+</div>
+<div class="listing-author">
+Aaron Powell
+</div>
+</a>
 </div>
 </div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="1" data-categories="UiUyQ01vZGVsaW5nJTJDUmVncmVzc2lvbiUyQ1JBRyUyQ0VEQQ==" data-listing-date-sort="1775970000000" data-listing-file-modified-sort="1783526952749" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="444">
-<a href="./projects/taxi-tips.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./images/nyc-taxi-tips.png" class="thumbnail-image card-img" style="height: 150px;">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Predicting NYC Yellow Taxi Tips
-</h5>
+<div class="quarto-post image-left" data-index="3" data-categories="UiUyQ01vZGVsaW5nJTJDUmVncmVzc2lvbiUyQ1JBRyUyQ0VEQQ==" data-listing-date-sort="1775970000000" data-listing-file-modified-sort="1783526952749" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="444">
+<div class="thumbnail"><a href="./projects/taxi-tips.html" class="no-external">
+
+<img loading="lazy" src="./images/nyc-taxi-tips.png" class="thumbnail-image">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./projects/taxi-tips.html" class="no-external">Predicting NYC Yellow Taxi Tips</a>
+</h3>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('Ug=='); return false;">R</div>
@@ -292,22 +378,31 @@ Predicting NYC Yellow Taxi Tips
 <div class="listing-category" onclick="window.quartoListingCategory('RURB'); return false;">EDA</div>
 
 </div>
-<div class="card-text listing-description delink">
+<div class="delink listing-description"><a href="./projects/taxi-tips.html" class="no-external">
 <p>Analysis of tipping behavior in NYC Yellow Taxis using 2025 TLC data.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./projects/taxi-tips.html" class="no-external">
+<div class="listing-date">
+Apr 12, 2026
+</div>
+<div class="listing-author">
+Aaron Powell
+</div>
+</a>
 </div>
 </div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="2" data-categories="UiUyQ01vZGVsaW5nJTJDUmVncmVzc2lvbiUyQ0VEQSUyQ0thZ2dsZQ==" data-listing-date-sort="1775797200000" data-listing-file-modified-sort="1777492082122" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="590">
-<a href="./projects/housing-prices.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./images/kaggle_5407_media_housesbanner.png" class="thumbnail-image card-img" style="height: 150px;">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Predicting Ames Housing Prices
-</h5>
+<div class="quarto-post image-left" data-index="4" data-categories="UiUyQ01vZGVsaW5nJTJDUmVncmVzc2lvbiUyQ0VEQSUyQ0thZ2dsZQ==" data-listing-date-sort="1775797200000" data-listing-file-modified-sort="1777492082122" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="590">
+<div class="thumbnail"><a href="./projects/housing-prices.html" class="no-external">
+
+<img loading="lazy" src="./images/kaggle_5407_media_housesbanner.png" class="thumbnail-image">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./projects/housing-prices.html" class="no-external">Predicting Ames Housing Prices</a>
+</h3>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('Ug=='); return false;">R</div>
@@ -321,22 +416,31 @@ Predicting Ames Housing Prices
 <div class="listing-category" onclick="window.quartoListingCategory('S2FnZ2xl'); return false;">Kaggle</div>
 
 </div>
-<div class="card-text listing-description delink">
+<div class="delink listing-description"><a href="./projects/housing-prices.html" class="no-external">
 <p>Linear regression analysis of housing prices in Ames, Iowa.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./projects/housing-prices.html" class="no-external">
+<div class="listing-date">
+Apr 10, 2026
+</div>
+<div class="listing-author">
+Aaron Powell
+</div>
+</a>
 </div>
 </div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="3" data-categories="UiUyQ01vZGVsaW5nJTJDRURB" data-listing-date-sort="1772863200000" data-listing-file-modified-sort="1777492082121" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="48" data-listing-word-count-sort="9565">
-<a href="./projects/attrition.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./images/attrition.png" class="thumbnail-image card-img" style="height: 150px;">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Predicting FritoLays Attrition
-</h5>
+<div class="quarto-post image-left" data-index="5" data-categories="UiUyQ01vZGVsaW5nJTJDRURB" data-listing-date-sort="1772863200000" data-listing-file-modified-sort="1777492082121" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="48" data-listing-word-count-sort="9565">
+<div class="thumbnail"><a href="./projects/attrition.html" class="no-external">
+
+<img loading="lazy" src="./images/attrition.png" class="thumbnail-image">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./projects/attrition.html" class="no-external">Predicting FritoLays Attrition</a>
+</h3>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('Ug=='); return false;">R</div>
@@ -346,22 +450,31 @@ Predicting FritoLays Attrition
 <div class="listing-category" onclick="window.quartoListingCategory('RURB'); return false;">EDA</div>
 
 </div>
-<div class="card-text listing-description delink">
+<div class="delink listing-description"><a href="./projects/attrition.html" class="no-external">
 <p>Analysis of employee attrition and predictive modeling with KNN and Naive Bayes classifiers.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./projects/attrition.html" class="no-external">
+<div class="listing-date">
+Mar 7, 2026
+</div>
+<div class="listing-author">
+Aaron Powell
+</div>
+</a>
 </div>
 </div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="4" data-categories="UiUyQ1Zpc3VhbHMlMkNFREElMkNUaGVvcnk=" data-listing-date-sort="1767592800000" data-listing-file-modified-sort="1777919287305" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="10" data-listing-word-count-sort="1935">
-<a href="./projects/clt.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./images/clt.png" class="thumbnail-image card-img" style="height: 150px;">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Central Limit Theorem and Data Visualization study
-</h5>
+<div class="quarto-post image-left" data-index="6" data-categories="UiUyQ1Zpc3VhbHMlMkNFREElMkNUaGVvcnk=" data-listing-date-sort="1767592800000" data-listing-file-modified-sort="1777919287305" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="10" data-listing-word-count-sort="1935">
+<div class="thumbnail"><a href="./projects/clt.html" class="no-external">
+
+<img loading="lazy" src="./images/clt.png" class="thumbnail-image">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./projects/clt.html" class="no-external">Central Limit Theorem and Data Visualization study</a>
+</h3>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('Ug=='); return false;">R</div>
@@ -373,11 +486,52 @@ Central Limit Theorem and Data Visualization study
 <div class="listing-category" onclick="window.quartoListingCategory('VGhlb3J5'); return false;">Theory</div>
 
 </div>
-<div class="card-text listing-description delink">
+<div class="delink listing-description"><a href="./projects/clt.html" class="no-external">
 <p>Experimenting with R</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./projects/clt.html" class="no-external">
+<div class="listing-date">
+Jan 5, 2026
+</div>
+<div class="listing-author">
+Aaron Powell
+</div>
+</a>
 </div>
 </div>
-</div></a>
+<div class="quarto-post image-left" data-index="7" data-categories="UHl0aG9uJTJDTm90ZXM=" data-listing-date-sort="1763445600000" data-listing-file-modified-sort="1779209992233" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="895">
+<div class="thumbnail"><a href="./research/myFirstClass.html" class="no-external">
+
+<img loading="lazy" src="./images/oop.jpg" class="thumbnail-image">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./research/myFirstClass.html" class="no-external">My First Class</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('UHl0aG9u'); return false;">Python</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('Tm90ZXM='); return false;">Notes</div>
+
+</div>
+<div class="delink listing-description"><a href="./research/myFirstClass.html" class="no-external">
+<p>Object Oriented Programming big picture and examples.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./research/myFirstClass.html" class="no-external">
+<div class="listing-date">
+Nov 18, 2025
+</div>
+<div class="listing-author">
+Aaron Powell
+</div>
+</a>
+</div>
 </div>
 </div>
 <div class="listing-no-matching d-none">No matching items</div>

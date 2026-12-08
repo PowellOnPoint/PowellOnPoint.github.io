@@ -2,17 +2,13 @@
   {
     "listing": "/projects.html",
     "items": [
+      "/research/whom-to-call.html",
+      "/research/point-warehouse.html",
       "/projects/naiveVWAP_backtest_report.html",
       "/projects/taxi-tips.html",
       "/projects/housing-prices.html",
       "/projects/attrition.html",
-      "/projects/clt.html"
-    ]
-  },
-  {
-    "listing": "/research.html",
-    "items": [
-      "/research/point-warehouse.html",
+      "/projects/clt.html",
       "/research/myFirstClass.html"
     ]
   }
