@@ -13,11 +13,9 @@ website:
       - href: index.qmd
         text: Home
       - href: projects.qmd
-        text: Projects
+        text: Projects & Research
       - href: books.qmd
         text: Books
-      - href: research.qmd
-        text: Research
     right:
       - text: '<img src="/images/icons/github.svg" style="height:24px; vertical-align: middle;">'
         href: https://github.com/powellonpoint

@@ -1,13 +1,18 @@
 ---
-title: "Projects"
+title: "Projects & Research"
+aliases:
+  - research.html
 listing:
-  contents: projects/*.{qmd,ipynb}
-  type: grid
+  contents:
+    - projects/*.{qmd,ipynb}
+    - research/*.{qmd,ipynb}
+  type: default
   sort: "date desc"
   categories: true
   sort-ui: true
   filter-ui: true
-  fields: [image, title, subtitle, description, categories]
+  image-align: left
+  fields: [image, date, title, author, description, categories]
 ---
 
-Browse interactive reports, analyses, and visualizations. 
+Course projects, analyses, and research notes.
