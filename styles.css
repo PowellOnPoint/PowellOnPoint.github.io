@@ -1,73 +1,479 @@
-/* The article column grows with the viewport. A phone gets one padded column.
-   A wide monitor uses the screen instead of a centered 2000px strip. */
+/* Content pages fill the screen. The article grows with the viewport
+   and the side column grows with it, from a laptop through 4K.
+   Home and Army stay a centered band. */
 
-@media (max-width: 991.98px) {
-  body .page-columns {
-    grid-template-columns:
-      [screen-start] 0
-      [screen-start-inset page-start page-start-inset body-start-outset] 0
-      [body-start] 1rem
-      [body-content-start] minmax(0, 1fr)
-      [body-content-end] 1rem
-      [body-end] 0
-      [body-end-outset] 0
-      [page-end-inset] 0
-      [page-end] 0
-      [screen-end-inset] 0
-      [screen-end] !important;
-  }
+.navbar[data-bs-theme="dark"] {
+  --bs-body-color: #1c1917;
+  --bs-body-bg: #f6f3ee;
+  --bs-navbar-color: #1c1917;
+  --bs-navbar-hover-color: #6b2d3c;
+  --bs-navbar-active-color: #6b2d3c;
+  --bs-navbar-brand-color: #1c1917;
+  --bs-navbar-brand-hover-color: #6b2d3c;
+  --bs-emphasis-color: #1c1917;
+  color-scheme: light;
+  color: #1c1917;
+}
+
+.navbar .nav-link,
+.navbar .navbar-brand {
+  color: #1c1917;
+}
+
+.navbar .nav-link.active,
+.navbar .nav-link:hover {
+  color: #6b2d3c;
+}
+
+.quarto-about-trestles .about-image {
+  width: min(18rem, 100%) !important;
+  max-width: 100%;
+  height: auto;
+  box-shadow: 0 0 0 1px #e4ddd2;
 }
 
 @media (min-width: 992px) {
   body .page-columns {
     grid-template-columns:
-      [screen-start] clamp(1rem, 2vw, 2.5rem)
+      [screen-start] clamp(1.25rem, 2.5vw, 3.5rem)
       [screen-start-inset] 0
       [page-start page-start-inset] 0
       [body-start-outset] 0
       [body-start] 0
       [body-content-start] minmax(0, 1fr)
-      [body-content-end] clamp(1.25rem, 2vw, 2.5rem)
+      [body-content-end] clamp(1.75rem, 2.5vw, 3.5rem)
       [body-end] 0
-      [body-end-outset] minmax(0px, 16rem)
+      [body-end-outset] clamp(18rem, 22vw, 42rem)
       [page-end-inset] 0
-      [page-end] 0
-      [screen-end-inset] clamp(1rem, 2vw, 2.5rem)
-      [screen-end] !important;
+      [page-end] clamp(1.25rem, 2.5vw, 3.5rem)
+      [screen-end-inset] 0
+      [screen-end];
   }
 
-  /* Home and Army have no margin column, so the portrait and text use the screen. */
-  #quarto-content.page-columns > .quarto-about-trestles {
+  body.home #quarto-content.page-columns > .quarto-about-trestles,
+  body.army #quarto-content.page-columns > .quarto-about-trestles {
     grid-column: screen-start / screen-end;
-    padding-inline: clamp(1.25rem, 3vw, 3.5rem);
     box-sizing: border-box;
+    margin-inline: auto;
   }
 
-  .quarto-about-trestles .about-entity {
-    flex: 0 1 22rem;
-    width: min(22rem, 34%);
+  body.home #quarto-content.page-columns > .quarto-about-trestles {
+    width: min(72rem, calc(100% - 4rem));
+    align-items: center;
+    gap: clamp(2rem, 4vw, 4.5rem);
+    padding-top: clamp(1.25rem, 5vh, 3.5rem);
+  }
+
+  body.home .quarto-about-trestles .about-entity {
+    flex: 0 0 auto;
+    width: min(22rem, 34vw);
     max-width: 22rem;
   }
 
-  .quarto-about-trestles .about-contents {
+  body.home .quarto-about-trestles .about-contents {
     flex: 1 1 auto;
     min-width: 0;
-  }
-
-  /* The homepage lede is short, so keep the portrait and text together in the middle. */
-  body.home #quarto-content.page-columns > .quarto-about-trestles {
-    max-width: 76rem;
-    margin-inline: auto;
-    align-items: center;
-  }
-
-  body.home .quarto-about-trestles .about-contents {
     max-width: 38rem;
+  }
+
+  body.army #quarto-content.page-columns > .quarto-about-trestles {
+    width: min(68rem, calc(100% - 4rem));
+    align-items: flex-start;
+    gap: clamp(1.5rem, 3vw, 3rem);
+    padding-top: 1.25rem;
+  }
+
+  body.army .quarto-about-trestles .about-entity {
+    flex: 0 0 auto;
+    width: min(18rem, 28vw);
+    max-width: 18rem;
+    position: sticky;
+    top: 5.5rem;
+  }
+
+  body.army .quarto-about-trestles .about-contents {
+    flex: 1 1 auto;
+    max-width: 40rem;
+    min-width: 0;
   }
 }
 
-.quarto-about-trestles .about-image {
-  width: min(20em, 100%) !important;
-  max-width: 100%;
+body.home #title-block-header.quarto-title-block,
+body.army #title-block-header.quarto-title-block {
+  border-bottom: 0;
+  margin-bottom: 0.4rem;
+  padding-bottom: 0;
+}
+
+body.home .quarto-title .title {
+  font-size: clamp(2.35rem, 3vw, 3.05rem);
+  line-height: 0.98;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+
+body.home .quarto-title .subtitle,
+body.army .quarto-title .subtitle {
+  font-family: "Source Sans 3", "Source Sans Pro", sans-serif;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #5c564e;
+}
+
+body.home .quarto-title .subtitle {
+  margin-top: 0.85rem;
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  max-width: 22rem;
+}
+
+body.home .quarto-title .subtitle::after {
+  content: "";
+  display: block;
+  width: 2.5rem;
+  height: 1px;
+  background: #6b2d3c;
+  margin-top: 1.05rem;
+}
+
+body.home .home-lede p {
+  font-size: clamp(1.32rem, 2vw, 1.68rem);
+  line-height: 1.42;
+  font-weight: 450;
+  letter-spacing: -0.015em;
+  max-width: 36rem;
+  margin-bottom: 0;
+}
+
+body.home .home-works {
+  margin-top: 1.75rem;
+  max-width: 36rem;
+}
+
+body.home .home-works p {
+  margin: 0;
+  padding: 0.55rem 0;
+  border-top: 1px solid #e4ddd2;
+  font-family: "Source Sans 3", "Source Sans Pro", sans-serif;
+  font-size: 1rem;
+  line-height: 1.35;
+  letter-spacing: 0.005em;
+}
+
+body.home .home-works p:last-child {
+  border-bottom: 1px solid #e4ddd2;
+}
+
+body.home .home-works a {
+  color: #1c1917;
+  text-decoration: none;
+}
+
+body.home .home-works a:hover {
+  color: #6b2d3c;
+}
+
+body.home .about-image {
+  width: 100% !important;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 18%;
+}
+
+body.army .flag-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0.2rem 0 1.15rem;
+}
+
+body.army .flag-row img {
+  height: 16px;
+  width: auto;
+  border: 0;
+  outline: 0;
+}
+
+body.contents #title-block-header .subtitle,
+body.contents #quarto-document-content > p:first-of-type,
+body.books #quarto-document-content > p:first-of-type {
+  font-family: "Source Sans 3", "Source Sans Pro", sans-serif;
+  color: #5c564e;
+  font-size: 1.02rem;
+}
+
+body.contents .quarto-listing-default .quarto-post {
+  display: grid;
+  grid-template-columns: 7.25rem minmax(0, 1fr);
+  column-gap: 1.25rem;
+  align-items: start;
+  margin: 0;
+  padding: 1.05rem 0 1.1rem;
+  border-bottom: 1px solid #e4ddd2;
+}
+
+body.contents .quarto-listing-default .metadata {
+  grid-column: 1;
+  grid-row: 1;
+  padding-top: 0.35rem;
+}
+
+body.contents .quarto-listing-default .metadata a {
+  color: #5c564e;
+  text-decoration: none;
+}
+
+body.contents .quarto-listing-default .body {
+  grid-column: 2;
+  grid-row: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+body.contents .quarto-listing-default .listing-date {
+  font-family: "Source Sans 3", "Source Sans Pro", sans-serif;
+  font-variant-numeric: tabular-nums;
+  font-size: 0.82rem;
+  letter-spacing: 0.03em;
+  color: #5c564e;
+}
+
+body.contents .quarto-listing-default .listing-title {
+  order: 1;
+  margin: 0;
+  font-family: "Newsreader", "Iowan Old Style", Palatino, serif;
+  font-size: 1.35rem;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+}
+
+body.contents .quarto-listing-default .listing-title a {
+  color: #1c1917;
+  text-decoration: none;
+}
+
+body.contents .quarto-listing-default .listing-title a:hover {
+  color: #6b2d3c;
+}
+
+body.contents .quarto-listing-default .listing-subtitle:empty,
+body.contents .quarto-listing-default .listing-author {
+  display: none;
+}
+
+body.contents .quarto-listing-default .listing-description {
+  order: 2;
+  margin: 0.25rem 0 0;
+  color: #3f3a34;
+  font-size: 1.02rem;
+}
+
+body.contents .quarto-listing-default .listing-description p {
+  margin: 0;
+}
+
+body.contents .quarto-listing-default .listing-categories {
+  order: 3;
+  margin: 0.4rem 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.7rem;
+}
+
+body.contents .quarto-listing-default .listing-category {
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+  margin: 0;
+  color: #6b2d3c;
+  font-family: "Source Sans 3", "Source Sans Pro", sans-serif;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+body.books h2 {
+  margin-top: 2.1rem;
+  font-family: "Source Sans 3", "Source Sans Pro", sans-serif;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #5c564e;
+}
+
+body.books li {
+  margin-bottom: 0.8rem;
+}
+
+body.books h3 {
+  font-size: 1.25rem;
+  margin-top: 1.6rem;
+}
+
+body.paper #title-block-header .subtitle {
+  max-width: 42rem;
+}
+
+body.paper .paper-kicker {
+  font-family: "Source Sans 3", "Source Sans Pro", sans-serif;
+  font-size: 0.95rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  color: #5c564e;
+  max-width: 42rem;
+  margin-bottom: 1rem;
+}
+
+.quarto-title .quarto-categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 0.85rem;
+  margin: 0.7rem 0 0.15rem;
+}
+
+.quarto-title .quarto-categories .quarto-category {
+  padding: 0;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  opacity: 1;
+  background: transparent;
+  color: #6b2d3c;
+  font-family: "Source Sans 3", "Source Sans Pro", sans-serif;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.quarto-title-meta {
+  font-family: "Source Sans 3", "Source Sans Pro", sans-serif;
+}
+
+body.paper .paper-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.25rem;
+  margin: 0 0 2rem;
+}
+
+body.paper .paper-actions p {
+  margin: 0;
+}
+
+body.paper .paper-action {
+  margin-right: 1.25rem;
+  font-family: "Source Sans 3", "Source Sans Pro", sans-serif;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: #6b2d3c;
+  border-bottom: 1px solid rgba(107, 45, 60, 0.45);
+}
+
+#quarto-margin-sidebar .quarto-listing-category-title {
+  font-family: "Source Sans 3", "Source Sans Pro", sans-serif;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #5c564e;
+}
+
+#quarto-margin-sidebar .quarto-listing-category .category {
+  font-family: "Source Sans 3", "Source Sans Pro", sans-serif;
+  font-size: 0.92rem;
+  color: #1c1917;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  padding: 0.12rem 0;
+  margin: 0;
+}
+
+body.paper .slide-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.7rem;
+}
+
+body.paper .slide-grid a {
+  display: block;
+  line-height: 0;
+  background: #fff;
+  box-shadow: 0 0 0 1px #e4ddd2;
+}
+
+body.paper .slide-grid img {
+  width: 100%;
   height: auto;
+  margin: 0;
+}
+
+body.paper .slide-rest {
+  margin-top: 0.95rem;
+}
+
+body.paper .slide-rest summary {
+  font-family: "Source Sans 3", "Source Sans Pro", sans-serif;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #6b2d3c;
+  cursor: pointer;
+  width: fit-content;
+}
+
+body.paper .slide-rest[open] summary {
+  margin-bottom: 0.8rem;
+}
+
+body.paper .paper-pdf {
+  width: 100%;
+  height: min(78vh, 52rem);
+  border: 1px solid #e4ddd2;
+  background: #fff;
+}
+
+@media (max-width: 991.98px) {
+  body.home .quarto-title .title {
+    font-size: 2.8rem;
+  }
+
+  body.home .about-entity,
+  body.army .about-entity {
+    width: min(16rem, 70vw);
+    margin-bottom: 0.5rem;
+  }
+
+  body.contents .quarto-listing-default .quarto-post {
+    grid-template-columns: 1fr;
+    row-gap: 0.2rem;
+  }
+
+  body.contents .quarto-listing-default .metadata,
+  body.contents .quarto-listing-default .body {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  body.contents .quarto-listing-default .metadata {
+    order: -1;
+    padding-top: 0.85rem;
+  }
+
+  body.paper .slide-grid {
+    grid-template-columns: 1fr;
+  }
 }

@@ -65,10 +65,10 @@ div.csl-indent {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-77d4f1fd4c14e6bebc7fdd27ace04e2b.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-c3cd9fb5a64f06f029b3a34f70d1b54c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-a81abef1594e8f37d4f689a93fce9dc2.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -96,12 +96,27 @@ div.csl-indent {
     "search-label": "Search"
   }
 }</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&amp;family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" rel="stylesheet">
+<meta name="theme-color" content="#f6f3ee">
 
 
 <link rel="stylesheet" href="../styles.css">
+<meta property="og:title" content="From Configuration Files to a Warehouse – Aaron Powell">
+<meta property="og:description" content="A database model for algorithmic trading systems: dated universes, price provenance, idempotent orders, and an implied-cash ledger.">
+<meta property="og:image" content="https://powellonpoint.github.io/research/slides/slide-01.png">
+<meta property="og:site_name" content="Aaron Powell">
+<meta property="og:image:height" content="810">
+<meta property="og:image:width" content="1440">
+<meta name="twitter:title" content="From Configuration Files to a Warehouse – Aaron Powell">
+<meta name="twitter:description" content="A database model for algorithmic trading systems: dated universes, price provenance, idempotent orders, and an implied-cash ledger.">
+<meta name="twitter:image" content="https://powellonpoint.github.io/research/slides/slide-01.png">
+<meta name="twitter:creator" content="@powellonpoint">
+<meta name="twitter:card" content="summary">
 </head>
 
-<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+<body class="nav-fixed paper quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -133,19 +148,19 @@ div.csl-indent {
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
     <a class="nav-link" href="https://github.com/powellonpoint"> 
-<span class="menu-text"><img src="../images/icons/github.svg" alt="GitHub" style="height:24px; vertical-align: middle;"></span></a>
+<span class="menu-text"><img src="../images/icons/github.svg" alt="GitHub" style="height:18px; vertical-align: middle;"></span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="https://www.linkedin.com/in/aaronmpowell2/"> 
-<span class="menu-text"><img src="../images/icons/linkedin.svg" alt="LinkedIn" style="height:24px; vertical-align: middle;"></span></a>
+<span class="menu-text"><img src="../images/icons/linkedin.svg" alt="LinkedIn" style="height:18px; vertical-align: middle;"></span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="https://x.com/powellonpoint"> 
-<span class="menu-text"><img src="../images/icons/x-custom.svg" alt="X" style="height:24px; vertical-align: middle;"></span></a>
+<span class="menu-text"><img src="../images/icons/x-custom.svg" alt="X" style="height:18px; vertical-align: middle;"></span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="../army.html"> 
-<span class="menu-text"><img src="../images/icons/cif--us.svg" alt="Army" style="height:22px; vertical-align: middle;"></span></a>
+<span class="menu-text"><img src="../images/icons/cif--us.svg" alt="Army" style="height:16px; vertical-align: middle;"></span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -165,7 +180,7 @@ div.csl-indent {
    
   <ul class="collapse">
   <li><a href="#presentation" id="toc-presentation" class="nav-link active" data-scroll-target="#presentation"><span class="header-section-number">1</span> Presentation</a></li>
-  <li><a href="#full-text" id="toc-full-text" class="nav-link" data-scroll-target="#full-text"><span class="header-section-number">2</span> Full Text</a></li>
+  <li><a href="#full-text" id="toc-full-text" class="nav-link" data-scroll-target="#full-text"><span class="header-section-number">2</span> Full text</a></li>
   <li><a href="#citation" id="toc-citation" class="nav-link" data-scroll-target="#citation"><span class="header-section-number">3</span> Citation</a></li>
   </ul>
 </nav>
@@ -216,27 +231,37 @@ div.csl-indent {
 </header>
 
 
-<p>Course paper and presentation for DS 7330, File Organization and Database Management, Fall 2026. Master of Science in Data Science, Southern Methodist University.</p>
-<p><a href="point-warehouse.pdf"><img src="https://img.shields.io/badge/Paper-PDF-blue.png" class="img-fluid"></a> <a href="point-warehouse.pptx"><img src="https://img.shields.io/badge/Slides-PowerPoint-orange.png" class="img-fluid"></a></p>
+<p class="paper-kicker">
+DS 7330 · File Organization and Database Management · Fall 2026 · Southern Methodist University
+</p>
+<div class="paper-actions">
+<p><a href="point-warehouse.pdf" class="paper-action">Paper</a> <a href="point-warehouse.pptx" class="paper-action">Slides</a></p>
+</div>
 <section id="presentation" class="level2" data-number="1">
 <h2 data-number="1" class="anchored" data-anchor-id="presentation"><span class="header-section-number">1</span> Presentation</h2>
-<p>Select a slide to enlarge it. <a href="point-warehouse.pptx">Download the PowerPoint</a>.</p>
-<a href="slides/slide-01.png" class="lightbox" data-gallery="point-slides"><img src="slides/slide-01.png" class="img-fluid" alt="Title slide. From Configuration Files to a Warehouse. Designing a reliable database for POINT, an automated stock-picking program. Aaron Powell, M.S. in Data Science, Southern Methodist University. DS 7330, Fall 2026." style="margin-bottom:1rem;"></a>
-<a href="slides/slide-02.png" class="lightbox" data-gallery="point-slides"><img src="slides/slide-02.png" class="img-fluid" alt="What is POINT? Gather data, pick a ranked menu of stocks, send orders to a broker, and check cash from completed trades." style="margin-bottom:1rem;"></a>
-<a href="slides/slide-03.png" class="lightbox" data-gallery="point-slides"><img src="slides/slide-03.png" class="img-fluid" alt="Why loose files failed in one month. Overwritten lists, disconnected logs, and no unique keys, against the need for history, locked receipts, and safe retries." style="margin-bottom:1rem;"></a>
-<a href="slides/slide-04.png" class="lightbox" data-gallery="point-slides"><img src="slides/slide-04.png" class="img-fluid" alt="Baseline on October 2, 2026. 36 automated runs, 261 completed trades, 56 rejected orders, and 5 still waiting, with no unique keys." style="margin-bottom:1rem;"></a>
-<a href="slides/slide-05.png" class="lightbox" data-gallery="point-slides"><img src="slides/slide-05.png" class="img-fluid" alt="Four rules: dated universe snapshots, locked price receipts, a single order id, and cash calculated from starting funds plus completed trades." style="margin-bottom:1rem;"></a>
-<a href="slides/slide-06.png" class="lightbox" data-gallery="point-slides"><img src="slides/slide-06.png" class="img-fluid" alt="Two databases. Production has 8 tables and 3 views for live trading. The test sandbox has 5 tables and 1 cash view for the proof." style="margin-bottom:1rem;"></a>
-<a href="slides/slide-07.png" class="lightbox" data-gallery="point-slides"><img src="slides/slide-07.png" class="img-fluid" alt="Cash view. Current cash equals starting cash minus purchases plus sales. Account A1 on October 2: 95,000 dollars start, plus 2,040 dollars sold, minus 4,575 dollars bought, equals 92,465 dollars." style="margin-bottom:1rem;"></a>
-<a href="slides/slide-08.png" class="lightbox" data-gallery="point-slides"><img src="slides/slide-08.png" class="img-fluid" alt="Test results. Every session balanced to the penny across two accounts and 17 orders over four trading days." style="margin-bottom:1rem;"></a>
-<a href="slides/slide-09.png" class="lightbox" data-gallery="point-slides"><img src="slides/slide-09.png" class="img-fluid" alt="Integrity tests. Calculation error was zero. Changing a close to 480 dollars left the 510 dollar receipts intact. Reloaded orders updated status without overwriting prices." style="margin-bottom:1rem;"></a>
-<a href="slides/slide-10.png" class="lightbox" data-gallery="point-slides"><img src="slides/slide-10.png" class="img-fluid" alt="Next steps: deploy the cash rules to live POINT, support streaming sessions, and add dividends, fees, wash sales, and formal statements." style="margin-bottom:1rem;"></a>
-<a href="slides/slide-11.png" class="lightbox" data-gallery="point-slides"><img src="slides/slide-11.png" class="img-fluid" alt="Summary. Reliable keys turn fragile trade logs into an auditable ledger. Questions and a live MySQL demonstration. Aaron Powell." style="margin-bottom:1rem;"></a>
+<p>Four slides from the talk. Select any slide to enlarge it.</p>
+<div class="slide-grid">
+<a href="slides/slide-01.png" class="lightbox" data-gallery="point-slides"><img src="slides/slide-01.png" class="img-fluid" alt="Title slide. From Configuration Files to a Warehouse. Designing a reliable database for POINT, an automated stock-picking program. Aaron Powell, M.S. in Data Science, Southern Methodist University. DS 7330, Fall 2026."></a>
+<a href="slides/slide-02.png" class="lightbox" data-gallery="point-slides"><img src="slides/slide-02.png" class="img-fluid" alt="What is POINT? Gather data, pick a ranked menu of stocks, send orders to a broker, and check cash from completed trades."></a>
+<a href="slides/slide-03.png" class="lightbox" data-gallery="point-slides"><img src="slides/slide-03.png" class="img-fluid" alt="Why loose files failed in one month. Overwritten lists, disconnected logs, and no unique keys, against the need for history, locked receipts, and safe retries."></a>
+<a href="slides/slide-04.png" class="lightbox" data-gallery="point-slides"><img src="slides/slide-04.png" class="img-fluid" alt="Baseline on October 2, 2026. 36 automated runs, 261 completed trades, 56 rejected orders, and 5 still waiting, with no unique keys."></a>
+</div>
+<details class="slide-rest">
+<summary>All slides</summary>
+<div class="slide-grid">
+<a href="slides/slide-05.png" class="lightbox" data-gallery="point-slides"><img src="slides/slide-05.png" class="img-fluid" alt="Four rules: dated universe snapshots, locked price receipts, a single order id, and cash calculated from starting funds plus completed trades."></a>
+<a href="slides/slide-06.png" class="lightbox" data-gallery="point-slides"><img src="slides/slide-06.png" class="img-fluid" alt="Two databases. Production has 8 tables and 3 views for live trading. The test sandbox has 5 tables and 1 cash view for the proof."></a>
+<a href="slides/slide-07.png" class="lightbox" data-gallery="point-slides"><img src="slides/slide-07.png" class="img-fluid" alt="Cash view. Current cash equals starting cash minus purchases plus sales. Account A1 on October 2: 95,000 dollars start, plus 2,040 dollars sold, minus 4,575 dollars bought, equals 92,465 dollars."></a>
+<a href="slides/slide-08.png" class="lightbox" data-gallery="point-slides"><img src="slides/slide-08.png" class="img-fluid" alt="Test results. Every session balanced to the penny across two accounts and 17 orders over four trading days."></a>
+<a href="slides/slide-09.png" class="lightbox" data-gallery="point-slides"><img src="slides/slide-09.png" class="img-fluid" alt="Integrity tests. Calculation error was zero. Changing a close to 480 dollars left the 510 dollar receipts intact. Reloaded orders updated status without overwriting prices."></a>
+<a href="slides/slide-10.png" class="lightbox" data-gallery="point-slides"><img src="slides/slide-10.png" class="img-fluid" alt="Next steps: deploy the cash rules to live POINT, support streaming sessions, and add dividends, fees, wash sales, and formal statements."></a>
+<a href="slides/slide-11.png" class="lightbox" data-gallery="point-slides"><img src="slides/slide-11.png" class="img-fluid" alt="Summary. Reliable keys turn fragile trade logs into an auditable ledger. Questions and a live MySQL demonstration. Aaron Powell."></a>
+</div>
+</details>
 </section>
 <section id="full-text" class="level2" data-number="2">
-<h2 data-number="2" class="anchored" data-anchor-id="full-text"><span class="header-section-number">2</span> Full Text</h2>
-<iframe src="point-warehouse.pdf" title="From Configuration Files to a Warehouse" width="100%" height="900" style="border:1px solid #dee2e6;"></iframe>
-<p><a href="point-warehouse.pdf">Download the PDF</a>.</p>
+<h2 data-number="2" class="anchored" data-anchor-id="full-text"><span class="header-section-number">2</span> Full text</h2>
+<iframe class="paper-pdf" src="point-warehouse.pdf" title="From Configuration Files to a Warehouse"></iframe>
 </section>
 <section id="citation" class="level2" data-number="3">
 <h2 data-number="3" class="anchored" data-anchor-id="citation"><span class="header-section-number">3</span> Citation</h2>
@@ -728,6 +753,19 @@ Powell, Aaron. 2026. <em>From Configuration Files to a Warehouse: Universe Resol
   window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Aaron Powell</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>2026</p>
+</div>
+  </div>
+</footer>
 
 
 

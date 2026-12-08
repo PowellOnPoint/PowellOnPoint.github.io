@@ -25,21 +25,21 @@
     "href": "research/whom-to-call.html",
     "title": "Whom to Call for a Deposit",
     "section": "",
-    "text": "Course paper and presentation for MSDS 6372, Applied Statistics: Inference and Modeling, Fall 2026. Master of Science in Data Science, Southern Methodist University."
+    "text": "MSDS 6372 · Applied Statistics: Inference and Modeling · Fall 2026 · Southern Methodist University"
   },
   {
     "objectID": "research/whom-to-call.html#presentation",
     "href": "research/whom-to-call.html#presentation",
     "title": "Whom to Call for a Deposit",
     "section": "1 Presentation",
-    "text": "1 Presentation\nSelect a slide to enlarge it. Download the PowerPoint."
+    "text": "1 Presentation\nFour slides from the talk. Select any slide to enlarge it.\n\n\n\n\n\n\n\nAll slides"
   },
   {
     "objectID": "research/whom-to-call.html#full-text",
     "href": "research/whom-to-call.html#full-text",
     "title": "Whom to Call for a Deposit",
-    "section": "2 Full Text",
-    "text": "2 Full Text\n\nDownload the PDF."
+    "section": "2 Full text",
+    "text": "2 Full text"
   },
   {
     "objectID": "research/whom-to-call.html#citation",
@@ -95,7 +95,7 @@
     "href": "projects.html",
     "title": "Projects & Research",
     "section": "",
-    "text": "Course projects, analyses, and research notes.\n\n\n\n\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n      \n        Author\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nWhom to Call for a Deposit\n\n\n\nR\n\nLogistic\n\nClassification\n\nBank Marketing\n\n\n\n\nWho subscribes to a term deposit, from a pre-call logistic model and a completed-call PCA lasso.\n\n\n\n\n\n\nDec 8, 2026\n\n\nAaron Powell, Isabella Westlauer\n\n\n\n\n\n\n\n\n\n\n\n\nFrom Configuration Files to a Warehouse\n\n\n\nMySQL\n\nDatabase\n\nTrading\n\nPOINT\n\n\n\n\nA database model for algorithmic trading systems: dated universes, price provenance, idempotent orders, and an implied-cash ledger.\n\n\n\n\n\n\nNov 24, 2026\n\n\nAaron Powell\n\n\n\n\n\n\n\n\n\n\n\n\nNaive VWAP model\n\n\n\nPython\n\nModeling\n\nInvestments\n\n\n\n\nBacktest report of a VWAP model and trade allocation settings.\n\n\n\n\n\n\nMay 5, 2026\n\n\nAaron Powell\n\n\n\n\n\n\n\n\n\n\n\n\nPredicting NYC Yellow Taxi Tips\n\n\n\nR\n\nModeling\n\nRegression\n\nRAG\n\nEDA\n\n\n\n\nAnalysis of tipping behavior in NYC Yellow Taxis using 2025 TLC data.\n\n\n\n\n\n\nApr 12, 2026\n\n\nAaron Powell\n\n\n\n\n\n\n\n\n\n\n\n\nPredicting Ames Housing Prices\n\n\n\nR\n\nModeling\n\nRegression\n\nEDA\n\nKaggle\n\n\n\n\nLinear regression analysis of housing prices in Ames, Iowa.\n\n\n\n\n\n\nApr 10, 2026\n\n\nAaron Powell\n\n\n\n\n\n\n\n\n\n\n\n\nPredicting FritoLays Attrition\n\n\n\nR\n\nModeling\n\nEDA\n\n\n\n\nAnalysis of employee attrition and predictive modeling with KNN and Naive Bayes classifiers.\n\n\n\n\n\n\nMar 7, 2026\n\n\nAaron Powell\n\n\n\n\n\n\n\n\n\n\n\n\nCentral Limit Theorem and Data Visualization study\n\n\n\nR\n\nVisuals\n\nEDA\n\nTheory\n\n\n\n\nExperimenting with R\n\n\n\n\n\n\nJan 5, 2026\n\n\nAaron Powell\n\n\n\n\n\n\n\n\n\n\n\n\nMy First Class\n\n\n\nPython\n\nNotes\n\n\n\n\nObject Oriented Programming big picture and examples.\n\n\n\n\n\n\nNov 18, 2025\n\n\nAaron Powell\n\n\n\n\n\nNo matching items"
+    "text": "Course projects, analyses, and research notes.\n\n\n\n\n\n\n\n\n\nWhom to Call for a Deposit\n\n\n\nR\n\nLogistic\n\nClassification\n\nBank Marketing\n\n\n\n\nWho subscribes to a term deposit, from a pre-call logistic model and a completed-call PCA lasso.\n\n\n\n\n\n\nDec 8, 2026\n\n\n\n\n\n\n\nFrom Configuration Files to a Warehouse\n\n\n\nMySQL\n\nDatabase\n\nTrading\n\nPOINT\n\n\n\n\nA database model for algorithmic trading systems: dated universes, price provenance, idempotent orders, and an implied-cash ledger.\n\n\n\n\n\n\nNov 24, 2026\n\n\n\n\n\n\n\nNaive VWAP model\n\n\n\nPython\n\nModeling\n\nInvestments\n\n\n\n\nBacktest report of a VWAP model and trade allocation settings.\n\n\n\n\n\n\nMay 5, 2026\n\n\n\n\n\n\n\nPredicting NYC Yellow Taxi Tips\n\n\n\nR\n\nModeling\n\nRegression\n\nRAG\n\nEDA\n\n\n\n\nAnalysis of tipping behavior in NYC Yellow Taxis using 2025 TLC data.\n\n\n\n\n\n\nApr 12, 2026\n\n\n\n\n\n\n\nPredicting Ames Housing Prices\n\n\n\nR\n\nModeling\n\nRegression\n\nEDA\n\nKaggle\n\n\n\n\nLinear regression analysis of housing prices in Ames, Iowa.\n\n\n\n\n\n\nApr 10, 2026\n\n\n\n\n\n\n\nPredicting FritoLays Attrition\n\n\n\nR\n\nModeling\n\nEDA\n\n\n\n\nAnalysis of employee attrition and predictive modeling with KNN and Naive Bayes classifiers.\n\n\n\n\n\n\nMar 7, 2026\n\n\n\n\n\n\n\nCentral Limit Theorem and Data Visualization study\n\n\n\nR\n\nVisuals\n\nEDA\n\nTheory\n\n\n\n\nExperimenting with R\n\n\n\n\n\n\nJan 5, 2026\n\n\n\n\n\n\n\nMy First Class\n\n\n\nPython\n\nNotes\n\n\n\n\nObject Oriented Programming big picture and examples.\n\n\n\n\n\n\nNov 18, 2025\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "about.html",
@@ -109,7 +109,7 @@
     "href": "index.html",
     "title": "Aaron Powell",
     "section": "",
-    "text": "A price, a tip, a phone call, a fill. Each one is a decision that already happened, and each one leaves a record that can be checked. This site is about those two moments: what you can know before you act, and what has to stay true after you do."
+    "text": "A price, a tip, a phone call, a fill. Each one is a decision that already happened, and each one leaves a record that can be checked. This site is about those two moments: what you can know before you act, and what has to stay true after you do.\n\n\nFrom Configuration Files to a Warehouse\nWhom to Call for a Deposit\nPredicting NYC Yellow Taxi Tips"
   },
   {
     "objectID": "projects/taxi-tips.html",
@@ -361,21 +361,21 @@
     "href": "research/point-warehouse.html",
     "title": "From Configuration Files to a Warehouse",
     "section": "",
-    "text": "Course paper and presentation for DS 7330, File Organization and Database Management, Fall 2026. Master of Science in Data Science, Southern Methodist University."
+    "text": "DS 7330 · File Organization and Database Management · Fall 2026 · Southern Methodist University"
   },
   {
     "objectID": "research/point-warehouse.html#presentation",
     "href": "research/point-warehouse.html#presentation",
     "title": "From Configuration Files to a Warehouse",
     "section": "1 Presentation",
-    "text": "1 Presentation\nSelect a slide to enlarge it. Download the PowerPoint."
+    "text": "1 Presentation\nFour slides from the talk. Select any slide to enlarge it.\n\n\n\n\n\n\n\nAll slides"
   },
   {
     "objectID": "research/point-warehouse.html#full-text",
     "href": "research/point-warehouse.html#full-text",
     "title": "From Configuration Files to a Warehouse",
-    "section": "2 Full Text",
-    "text": "2 Full Text\n\nDownload the PDF."
+    "section": "2 Full text",
+    "text": "2 Full text"
   },
   {
     "objectID": "research/point-warehouse.html#citation",
