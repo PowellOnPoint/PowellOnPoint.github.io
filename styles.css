@@ -130,15 +130,6 @@ body.home .quarto-title .subtitle {
   max-width: 22rem;
 }
 
-body.home .quarto-title .subtitle::after {
-  content: "";
-  display: block;
-  width: 2.5rem;
-  height: 1px;
-  background: #6b2d3c;
-  margin-top: 1.05rem;
-}
-
 body.home .home-lede p {
   font-size: clamp(1.32rem, 2vw, 1.68rem);
   line-height: 1.42;
@@ -447,11 +438,41 @@ body.paper .paper-pdf {
 }
 
 @media (max-width: 991.98px) {
+  body.home .quarto-about-trestles {
+    align-items: center;
+    text-align: center;
+  }
+
+  body.home .quarto-title,
+  body.home .quarto-title .title,
+  body.home .quarto-title .subtitle,
+  body.home .home-lede,
+  body.home .home-lede p,
+  body.home .home-works {
+    text-align: center;
+  }
+
+  body.home .quarto-title .subtitle,
+  body.home .home-lede p,
+  body.home .home-works {
+    margin-inline: auto;
+  }
+
   body.home .quarto-title .title {
     font-size: 2.8rem;
   }
 
-  body.home .about-entity,
+  body.home .about-entity {
+    width: min(18rem, 78vw);
+    margin-inline: auto;
+    margin-bottom: 0.5rem;
+    padding-inline: 0;
+  }
+
+  body.home .about-image {
+    margin-inline: auto;
+  }
+
   body.army .about-entity {
     width: min(16rem, 70vw);
     margin-bottom: 0.5rem;
