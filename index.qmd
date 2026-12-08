@@ -1,6 +1,9 @@
 ---
 title: "Aaron Powell"
 subtitle: "Models, markets, and the record of a decision"
+format:
+  html:
+    body-classes: home
 image: images/prof_pic.jpg
 about:
   template: trestles
