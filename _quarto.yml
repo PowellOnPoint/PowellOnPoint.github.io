@@ -17,14 +17,14 @@ website:
       - href: books.qmd
         text: Books
     right:
-      - text: '<img src="/images/icons/github.svg" style="height:24px; vertical-align: middle;">'
+      - text: '<img src="/images/icons/github.svg" alt="GitHub" style="height:24px; vertical-align: middle;">'
         href: https://github.com/powellonpoint
-      - text: '<img src="/images/icons/linkedin.svg" style="height:24px; vertical-align: middle;">'
-        href: https://linkedin.com/in/aaronmpowell2
-      - text: '<img src="/images/icons/x-custom.svg" style="height:24px; vertical-align: middle;">'
+      - text: '<img src="/images/icons/linkedin.svg" alt="LinkedIn" style="height:24px; vertical-align: middle;">'
+        href: https://www.linkedin.com/in/aaronmpowell2/
+      - text: '<img src="/images/icons/x-custom.svg" alt="X" style="height:24px; vertical-align: middle;">'
         href: https://x.com/powellonpoint
-      - text: '<img src="/images/icons/cif--us.svg" style="height:22px; vertical-align: middle;">'
-        href: army.html
+      - text: '<img src="/images/icons/cif--us.svg" alt="Army" style="height:22px; vertical-align: middle;">'
+        href: army.qmd
 
 format:
   html:
@@ -32,15 +32,15 @@ format:
     toc: true
     grid:
       sidebar-width: 250px
-      body-width: 2000px
-      margin-width: 150px
+      body-width: 1100px
+      margin-width: 250px
     code-copy: true
     code-overflow: wrap
 
 bibliography: references.bib
 
 execute:
-  freeze: auto
+  freeze: true
 
 
 

@@ -20,7 +20,7 @@ Not all inclusive, but the ones you may want to read.
   When boot camps were not enough, this book filled in all the gaps, expanded my knowledge of object oriented programming, and opened the door to expert Python programming. Highly recommend reading linearly cover to cover for beginners and intermediate Python engineers. For Python 2.7 (or some Monte Python quotes) refer to the 5th edition, otherwise the 6th edition is more consolidated. 
 
 - **Doing Data Science** by Cathy O'Neil & Rachel Schutt   
-  Straight forward overview and lessons learned from Scientist in the field.
+  Straightforward overview and lessons learned from scientists in the field.
 
 - **Statistical Sleuth** by Fred L. Ramsey & Daniel W. Schafer (3rd Edition)   
   Excellent for foundational understanding of statistics and scientific testing. All concepts are discussed with case studies with plenty of practice problems. From t-tests to linear and logistic regression, this book has the concept, example and math. 
@@ -51,10 +51,10 @@ Not all inclusive, but the ones you may want to read.
   The encyclopedia for every battle relevant to the United States. Fair warning, reading this turns you into a staunch critic of every military movie made except Band of Brothers. 
 
 - **Russia and the West under Lenin and Stalin** By George F Kennan   
-  One of President's Truman's wisemen published this collection of oxford lectures and notes. Provides an excellent understanding of Soviet history from American perspective. 
+  One of President Truman's wise men published this collection of Oxford lectures and notes. Provides an excellent understanding of Soviet history from an American perspective. 
 
 - **In Peace and War** edited by Kenneth J. Hagan (30th Anniversary Edition)   
-  For a chronological experience of America's naval development from every battles to technology advancement. 
+  For a chronological experience of America's naval development from every battle to technology advancement. 
 
 - **Decision at Sea** by Craig L. Symonds   
   A more entertaining perspective of American naval lessons. 
@@ -64,8 +64,8 @@ Not all inclusive, but the ones you may want to read.
 
 ### Philosophy and Personal Development
 
-- **Extreme Ownership** By Jocko Willik    
+- **Extreme Ownership** by Jocko Willink
   Almost every military officer worth their salt knows the lessons in this book with applications well beyond military leadership.
 
 - **The Survivors Club** by Ben Sherwood   
-  Well deserved acknowledgement for helping motiviate myself during late teenage years. 
+  Well deserved acknowledgement for helping motivate myself during my late teenage years.
