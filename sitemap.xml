@@ -1,55 +1,55 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://powellonpoint.github.io/about.html</loc>
-    <lastmod>2026-04-29T19:48:02.112Z</lastmod>
-  </url>
-  <url>
-    <loc>https://powellonpoint.github.io/projects.html</loc>
-    <lastmod>2026-12-08T19:14:40.981Z</lastmod>
-  </url>
-  <url>
-    <loc>https://powellonpoint.github.io/projects/taxi-tips.html</loc>
-    <lastmod>2026-07-08T16:09:12.749Z</lastmod>
-  </url>
-  <url>
-    <loc>https://powellonpoint.github.io/projects/attrition.html</loc>
-    <lastmod>2026-04-29T19:48:02.121Z</lastmod>
-  </url>
-  <url>
-    <loc>https://powellonpoint.github.io/army.html</loc>
-    <lastmod>2026-09-10T00:34:51.893Z</lastmod>
+    <loc>https://powellonpoint.github.io/books.html</loc>
+    <lastmod>2026-12-08T20:16:33.924Z</lastmod>
   </url>
   <url>
     <loc>https://powellonpoint.github.io/research/whom-to-call.html</loc>
-    <lastmod>2026-12-08T19:14:03.919Z</lastmod>
+    <lastmod>2026-12-08T20:16:34.008Z</lastmod>
   </url>
   <url>
-    <loc>https://powellonpoint.github.io/research/point-warehouse.html</loc>
-    <lastmod>2026-11-24T17:48:50.505Z</lastmod>
-  </url>
-  <url>
-    <loc>https://powellonpoint.github.io/research/myFirstClass.html</loc>
-    <lastmod>2026-05-19T16:59:52.233Z</lastmod>
-  </url>
-  <url>
-    <loc>https://powellonpoint.github.io/books.html</loc>
-    <lastmod>2026-08-18T20:09:02.754Z</lastmod>
-  </url>
-  <url>
-    <loc>https://powellonpoint.github.io/projects/naiveVWAP_backtest_report.html</loc>
-    <lastmod>2026-05-05T18:28:43.607Z</lastmod>
-  </url>
-  <url>
-    <loc>https://powellonpoint.github.io/projects/housing-prices.html</loc>
-    <lastmod>2026-04-29T19:48:02.122Z</lastmod>
+    <loc>https://powellonpoint.github.io/army.html</loc>
+    <lastmod>2026-12-08T20:16:33.924Z</lastmod>
   </url>
   <url>
     <loc>https://powellonpoint.github.io/projects/clt.html</loc>
-    <lastmod>2026-05-04T18:28:07.305Z</lastmod>
+    <lastmod>2026-12-08T20:16:33.951Z</lastmod>
+  </url>
+  <url>
+    <loc>https://powellonpoint.github.io/projects/naiveVWAP_backtest_report.html</loc>
+    <lastmod>2026-12-08T20:16:33.952Z</lastmod>
+  </url>
+  <url>
+    <loc>https://powellonpoint.github.io/projects.html</loc>
+    <lastmod>2026-12-08T20:16:33.946Z</lastmod>
+  </url>
+  <url>
+    <loc>https://powellonpoint.github.io/about.html</loc>
+    <lastmod>2026-12-08T20:16:33.924Z</lastmod>
   </url>
   <url>
     <loc>https://powellonpoint.github.io/index.html</loc>
-    <lastmod>2026-09-10T00:34:51.893Z</lastmod>
+    <lastmod>2026-12-08T20:16:33.946Z</lastmod>
+  </url>
+  <url>
+    <loc>https://powellonpoint.github.io/projects/taxi-tips.html</loc>
+    <lastmod>2026-12-08T20:16:33.952Z</lastmod>
+  </url>
+  <url>
+    <loc>https://powellonpoint.github.io/projects/attrition.html</loc>
+    <lastmod>2026-12-08T20:16:33.950Z</lastmod>
+  </url>
+  <url>
+    <loc>https://powellonpoint.github.io/projects/housing-prices.html</loc>
+    <lastmod>2026-12-08T20:16:33.951Z</lastmod>
+  </url>
+  <url>
+    <loc>https://powellonpoint.github.io/research/point-warehouse.html</loc>
+    <lastmod>2026-12-08T20:16:33.957Z</lastmod>
+  </url>
+  <url>
+    <loc>https://powellonpoint.github.io/research/myFirstClass.html</loc>
+    <lastmod>2026-12-08T20:16:33.952Z</lastmod>
   </url>
 </urlset>
